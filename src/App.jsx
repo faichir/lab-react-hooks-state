@@ -4,6 +4,10 @@ import DarkModeToggle from './components/DarkModeToggle'
 import Cart from './components/Cart'
 
 const App = () => {
+  const [cart, setCart] = useState([])
+  const addToCart = (product) => {
+    setCart([cart, product])
+  }
   // TODO: Implement state for dark mode toggle
 
   // TODO: Implement state for cart management
@@ -23,6 +27,7 @@ const App = () => {
       {/* TODO: Implement category filter dropdown */}
       <label>Filter by Category: </label>
       <select>
+      <cart cart={cart}/>
         <option value="all">All</option>
         <option value="Fruits">Fruits</option>
         <option value="Dairy">Dairy</option>

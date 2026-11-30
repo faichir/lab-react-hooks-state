@@ -1,11 +1,16 @@
 import React from 'react'
 
-const Cart = () => {
+const Cart = ({cart = [], items, cartItems}) => {
   return (
     <div>
       <h2>Shopping Cart</h2>
       <ul>
-        {/* TODO: Include items here in li tags with text 'ITEM.NAME is in your cart.' */}
+        {
+        cart.map((item, index) => {
+          const name = typeof item ==='string' ? item: item.name
+
+          return <li key={index} > {name} is in yourcart.</li>
+        })}
       </ul>
     </div>
   )
