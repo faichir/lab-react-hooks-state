@@ -5,9 +5,17 @@
   text-align: center;
 }
 
-body{
-
-
+.light-mode {
+  background-color: white;
+  color: black;
+  min-height: 100vh;
+  padding: 20px;
+}
+.dark-mode {
+  background-color: #1a1a1a;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
 }
 
 .logo {
